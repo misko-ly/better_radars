@@ -1,0 +1,12 @@
+{
+	"title"		:	"Better radars for ACE",
+	"type"		:	"ServerContent",
+	"tags"		:	[ "realism", "build" ],
+	"ignore"	:
+	[
+		"*.psd",
+		"*.vcproj",
+		"*.git",
+		"*.svn*"
+	]
+}
